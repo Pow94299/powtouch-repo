@@ -1,23 +1,4 @@
 Package: com.powtouch.ioscontrol
-Version: 0.1.7-202610230847
-Architecture: iphoneos-arm64
-Maintainer: mrandaklak@gmail.com
-Installed-Size: 4048
-Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
-Conflicts: com.zjx.ioscontrol
-Replaces: com.zjx.ioscontrol
-Filename: debs/com.powtouch.ioscontrol_0.1.7-202610230847_iphoneos-arm64.deb
-Size: 2911922
-MD5sum: 37b939ad3a81c8f41c280af77ead4d5c
-SHA1: 31574aa05fee23b168ba9db8640712b39e664fc8
-SHA256: 8c61d1e1a0fc782794dc1af50b3f4fd9015adbafadfeea9a3eb8e5599cfbbeca
-Section: Utilities
-Description: PowTouch Main Application (rootless, iOS 15-16)
-Tag: role::developer
-Author: mrandaklak@gmail.com
-Name: PowTouch
-
-Package: com.powtouch.ioscontrol
 Version: 0.1.7-202610231957
 Architecture: iphoneos-arm64
 Maintainer: mrandaklak@gmail.com
@@ -87,6 +68,25 @@ Size: 2913904
 MD5sum: ef5a42dd7a329446fba92df3bd24598d
 SHA1: 5b754474b2c235ed049d642aa9fe5adba54f3f27
 SHA256: 64f9860c956c041b8aa817c71ca8705a25a77ca427d405f92aca7fbceb1e333c
+Section: Utilities
+Description: PowTouch Main Application (rootless, iOS 15-16)
+Tag: role::developer
+Author: mrandaklak@gmail.com
+Name: PowTouch
+
+Package: com.powtouch.ioscontrol
+Version: 0.1.7-202612280917
+Architecture: iphoneos-arm64
+Maintainer: mrandaklak@gmail.com
+Installed-Size: 4048
+Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
+Conflicts: com.zjx.ioscontrol
+Replaces: com.zjx.ioscontrol
+Filename: debs/com.powtouch.ioscontrol_0.1.7-202612280917_iphoneos-arm64.deb
+Size: 2912418
+MD5sum: aaf6629843311bf35cf3db37cfb6d1e0
+SHA1: d32abd77a6b24229c3c5d7ef5f66ce46cc93133f
+SHA256: 8cccc7cb6c663c6833eabaf9ba263b5aed9c460acb87138a89bfd7b5f1a1bb50
 Section: Utilities
 Description: PowTouch Main Application (rootless, iOS 15-16)
 Tag: role::developer

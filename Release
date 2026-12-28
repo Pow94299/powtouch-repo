@@ -1,33 +1,33 @@
 Architectures: iphoneos-arm64
 Codename: ios
 Components: main
-Date: Sun, 27 Dec 2026 08:50:53 +0000
+Date: Mon, 28 Dec 2026 02:17:59 +0000
 Description: PowTouch packages
 Label: PowTouch
 Origin: PowTouch
 Suite: stable
 Version: 1.0
 MD5Sum:
- 93873edc4ed5db30940ae94c0ac2d7a0             3280 Packages
- 6bb645e3a453465568088437a137d55d             1106 Packages.bz2
- 7eaf76a77e40d4fab70d919d41498aab              883 Packages.gz
- ec7b37a1acbef5653f15356369a54106              841 Packages.zst
- 2dcca3dc10d8b396cbadcb2bee7c92f7             2140 Release
+ 7942e81ede31dec2996563d68aa5f62c             3280 Packages
+ abc83f006ddebd73fecc0c93c83dbf40             1114 Packages.bz2
+ db893d7e790bbcba3e10bf77ac049087              883 Packages.gz
+ ea17854b8ac3121c0343459440b1577c              841 Packages.zst
+ f120f38b73152768ef9d3b874fdbf793             2140 Release
 SHA1:
- 8593335da36b5e58d7819fd4bfb15bd9ecab1f0f             3280 Packages
- 14e6680f05171781a261ab4dc83b36648a3f2cb8             1106 Packages.bz2
- eeabd46bf67b43dd381730e9b5236e0120480927              883 Packages.gz
- 634df27c06f2e851e50525e18177fc30bb2445e0              841 Packages.zst
- b5b7161d605bee12b5931426a01111980b980b7d             2140 Release
+ 744173e8ba9ed08edf036132c507175a96620bfb             3280 Packages
+ 3973b9124ccc3cc86530de09274781f1d5c31159             1114 Packages.bz2
+ 17935e249c58bc98ab3c4e1c2e014dd76b3d947a              883 Packages.gz
+ 68d80c8c3d0aa3924e6dd0b2b1030f0f0e7fec0e              841 Packages.zst
+ e979031140a9e7a8116fcaa50c54497f1fe78e73             2140 Release
 SHA256:
- e7dc9adc82c2dfae5d3dbda2e1660180632acf1a50f14f050b148f4559b36c86             3280 Packages
- 890df95d65f80d4cc8e8d3765eafa91512e1952eb26cb54fcecc211bfe1bc7f0             1106 Packages.bz2
- 69536504132a81c10a1895cf9ae51ad5e4db62a12bcaf4ae3844397fda6df9c2              883 Packages.gz
- e4b789ab863ad168b5bc2c96957720c49c63cf15a60f05e8368c8e40dfa0e94e              841 Packages.zst
- f0e5a561b176bf810cdff9a784c9ee129ca7132330553055cbbc4cf228ddd183             2140 Release
+ acd19ffee373b38a3671a0d91f0c3c63927884f41de472e09d67cdd87a8d913e             3280 Packages
+ ba1ca2bfa57e4203a530d4e9368bc78653003d51f0d952b6837024564c0021bf             1114 Packages.bz2
+ 51571cf571437fe645ca3e0a8792133f97c1276dc4a46fe6d4a5586e58cd6cd4              883 Packages.gz
+ 7d8654d8cbbc22650066e5580c2ee8f586bf045d176c4d7cbe7da9fcc6ee1336              841 Packages.zst
+ 95b21ca3423549be29b333b7e86f032b7c4e7f8610d2f3951afe5465483cb80f             2140 Release
 SHA512:
- ae2fc45919dc82c8f5b498719f9100e80cd0dbe20c3271324f721a4aa5b288dffa6336fdde04bf0e884511f13ed7203598d09eae6794f8680b6b01b7a2b19343             3280 Packages
- cb64dfd7dc4d9e9d08b54ef28aaac2f85b40c939b5c1520a6b47a5dd12b21051c2daaac599d5abd5076094f5398180e7d2f9df606b6bfd5f547679d971969ec1             1106 Packages.bz2
- 4327366450af7e765585c8fdc2783c9278e3d0daf381ecb95cb2bf4fc93ca961fd8efad3a0f2028064eb01b6ced7984316cbfdeece91e7a103e2ccb527a6d449              883 Packages.gz
- 17d0ed1d4333b4539dc1991e6580a584bc398b980cafcc62445cb1f37f3fd7f6eb40bec1dc0c776da9757b1bd8a1bbbcab024a6e7b7f4152b586f2ab3be96c81              841 Packages.zst
- 8fda9dbbb6a87532c8d0123ef40c52a02bfd9a9c8e5653c62225f7ab7d9083314a31f041db2e0cd2a46116d84004b5e988ab6c48dc364e2d7a446bb7847b8943             2140 Release
+ e075da8a4112d696700ef0725fc23f97138b997ed4d33115b7033a2687287ee9b998e2a397cfa22e2791aa151969057277c6d0b563533cde144677780ed4f4f6             3280 Packages
+ ac0bd0ae29c99a5bed1212975ec1a2d81c4cc31f07abc345176431db1d869bac3d8708c4558c8ebdcb595bc149af87757821914c552351f29d8aabe64b07ccc3             1114 Packages.bz2
+ b24369b7636cc84e2b41512b1fd934c03e8d5b3140792c1afc9a144d472124a4e30ca467becc14224c932a30fbbb4442c46fcb498eb141749d62538c6593dda6              883 Packages.gz
+ 1c42959f848722b5328a7b0c410be59cc5ebe99c7a9c45d1148adcfb4b5c88c2edad6190da627e15002a8df8217e0f27afb2452a159e949edca20726620370c4              841 Packages.zst
+ 004ebe5f7a30d3656260765379289b9fd885b751a5449845e48a24a5b6eace72c048ea6985cbe4ddf4d22af3e62c46f9642527347b7650afdb82c6695b6783db             2140 Release
